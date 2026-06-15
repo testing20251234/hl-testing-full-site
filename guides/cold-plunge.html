@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cold Plunge Singapore — Complete Guide to Cold Water Immersion (2026)</title>
+<meta name="description" content="Evidence-based guide to cold plunge (ice bath) in Singapore. How cold water immersion works, what the research says, safety essentials, where to find supervised cold plunge facilities, and what to expect.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#493020; --base:#f8f5f2; --band:#efe9dd; --cream-text:#f3ede4;
+  --muted-icon:#a4937e; --hair:rgba(73,48,32,0.18);
+  --serif:"EB Garamond","Iowan Old Style",Charter,Georgia,serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--serif);background:var(--base);color:var(--ink);font-size:18px;line-height:1.3;letter-spacing:-0.01em;}
+img{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+
+/* Marquee */
+.marquee{background:var(--band);overflow:hidden;padding:14px 0;white-space:nowrap;}
+.marquee-track{display:inline-block;animation:slide 32s linear infinite;}
+.marquee-track span{font-size:15px;letter-spacing:0.01em;padding:0 18px;}
+.marquee-track span::after{content:"\25AA";font-size:9px;vertical-align:2px;padding-left:36px;opacity:0.85;}
+@keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* Header */
+header{background:var(--ink);color:var(--cream-text);display:flex;align-items:center;justify-content:space-between;padding:22px 48px;gap:24px;}
+.brand{display:flex;align-items:center;gap:14px;font-size:21px;}
+.brand img{width:36px;height:36px;object-fit:contain;}
+nav ul{display:flex;list-style:none;gap:34px;}
+nav a{font-size:16.5px;opacity:0.92;}
+nav a:hover,nav a.current{opacity:1;text-decoration:underline;text-underline-offset:5px;}
+.pill{display:inline-block;border:1px solid var(--cream-text);border-radius:100px;padding:9px 26px;font-size:15.5px;transition:background .25s,color .25s;}
+.pill:hover{background:var(--cream-text);color:var(--ink);}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:82vh;}
+.hero-text{position:relative;background:url("https://static.wixstatic.com/media/11062b_e694bf88d61f44d38404501277bef8ed~mv2.jpg") center/cover no-repeat;color:var(--cream-text);display:flex;flex-direction:column;justify-content:center;padding:72px 64px;}
+.hero-text::before{content:"";position:absolute;inset:0;background:rgba(50,32,20,0.40);}
+.hero-text>*{position:relative;}
+.hero-text h1{font-size:clamp(44px,5.8vw,72px);font-weight:400;letter-spacing:-0.03em;line-height:1.05;max-width:9.5em;}
+.hero-text p{margin:26px 0 36px;max-width:30em;font-size:17.5px;line-height:1.45;opacity:0.95;}
+.hero-photo{background:url("https://static.wixstatic.com/media/297ad9_1e2eac3dbe2e446b81f18cb9662e33dbf000.jpg") center/cover no-repeat;}
+
+/* Sections */
+section{padding:96px 48px;}
+h2{font-size:clamp(36px,4.2vw,52px);font-weight:400;letter-spacing:-0.02em;line-height:1.1;}
+.centered{text-align:center;}
+.intro{font-style:italic;font-weight:500;max-width:46em;margin:26px auto 0;line-height:1.45;}
+
+/* Services / amenities grid */
+.amenities{max-width:1080px;margin:70px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:64px 48px;text-align:center;}
+.amenities .rule{grid-column:1 / -1;border-top:1px solid var(--ink);opacity:0.5;}
+.amenity svg{width:64px;height:64px;margin:0 auto 26px;stroke:var(--muted-icon);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;opacity:0.85;}
+.amenity .name{font-size:23px;}
+.amenity .sub{font-size:18px;margin-top:6px;font-style:italic;}
+
+/* Dark gallery */
+.dark{background:var(--ink);color:var(--cream-text);}
+.dark h2{text-align:center;margin-bottom:60px;}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1280px;margin:0 auto;}
+.gallery img{width:100%;aspect-ratio:3 / 4;object-fit:cover;}
+
+/* Rates teaser band */
+.band{background:var(--band);}
+.band h2{max-width:1240px;margin:0 auto 18px;}
+.band .lead{max-width:1240px;margin:0 auto 48px;font-style:italic;font-size:20px;}
+.rates-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;}
+.rates-grid>img{width:100%;aspect-ratio:8 / 7;object-fit:cover;}
+.offer{padding:24px 0;}
+.offer+.offer{border-top:1px solid var(--hair);}
+.offer h3{font-size:21px;font-weight:600;letter-spacing:0;}
+.offer p{font-style:italic;font-size:18px;margin-top:12px;line-height:1.4;}
+.buy{display:inline-block;background:var(--ink);color:var(--cream-text);border-radius:100px;padding:9px 28px;font-size:16px;margin-top:16px;transition:opacity .25s;}
+.buy:hover{opacity:0.85;}
+.ghost{display:inline-block;border:1px solid var(--ink);border-radius:100px;padding:9px 28px;font-size:16px;transition:background .25s,color .25s;}
+.ghost:hover{background:var(--ink);color:var(--cream-text);}
+
+/* Guides teaser */
+.guide-cards{max-width:1180px;margin:60px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.gcard{background:var(--base);border:1px solid var(--hair);border-radius:16px;padding:30px 30px 34px;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s;}
+.gcard:hover{box-shadow:0 10px 30px rgba(73,48,32,0.12);transform:translateY(-3px);}
+.gcard .gk{font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted-icon);}
+.gcard .gt{font-size:23px;margin-top:14px;line-height:1.18;}
+.gcard .gmeta{font-size:15px;font-style:italic;margin-top:14px;opacity:0.8;}
+.gcard .gmore{margin-top:auto;padding-top:20px;font-size:15px;text-decoration:underline;text-underline-offset:4px;}
+
+/* ── PRICING page ─────────────────────────────────────────────── */
+.page-head{background:var(--ink);color:var(--cream-text);padding:88px 48px 80px;text-align:center;}
+.page-head h1{font-size:clamp(40px,5vw,64px);font-weight:400;letter-spacing:-0.03em;line-height:1.05;}
+.page-head p{margin:22px auto 0;max-width:40em;font-size:18px;font-style:italic;opacity:0.94;}
+.banner{background:#f3e7d6;border-bottom:1px solid var(--hair);color:var(--ink);text-align:center;padding:13px 24px;font-size:15px;}
+.banner strong{font-weight:600;}
+.price-wrap{max-width:1080px;margin:0 auto;}
+.price-group{margin-top:78px;}
+.price-group:first-child{margin-top:0;}
+.price-group>h2{font-size:34px;margin-bottom:8px;}
+.price-group>.gsub{font-style:italic;font-size:18px;opacity:0.82;margin-bottom:30px;max-width:52em;}
+.ptable{width:100%;border-collapse:collapse;}
+.ptable th,.ptable td{text-align:left;padding:16px 14px;border-bottom:1px solid var(--hair);vertical-align:top;}
+.ptable th{font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted-icon);font-weight:600;font-family:var(--serif);}
+.ptable .nm{font-size:20px;font-weight:600;}
+.ptable .dt{font-size:15.5px;font-style:italic;opacity:0.82;margin-top:5px;line-height:1.35;}
+.ptable .price{font-size:21px;white-space:nowrap;}
+.ptable .member{font-size:14px;opacity:0.7;white-space:nowrap;}
+.ptable td.right{text-align:right;}
+.buy-sm{display:inline-block;background:var(--ink);color:var(--cream-text);border-radius:100px;padding:7px 20px;font-size:14.5px;white-space:nowrap;transition:opacity .25s;}
+.buy-sm:hover{opacity:0.85;}
+.buy-sm.soon{background:transparent;color:var(--muted-icon);border:1px solid var(--hair);}
+.tag{display:inline-block;font-size:12px;letter-spacing:0.04em;text-transform:uppercase;border:1px solid var(--hair);border-radius:100px;padding:2px 11px;margin-left:8px;vertical-align:2px;color:var(--muted-icon);}
+.finehead{margin-top:78px;font-size:26px;}
+.fine{font-size:15.5px;line-height:1.5;opacity:0.82;margin-top:14px;max-width:60em;}
+.fine li{margin:0 0 8px 1.2em;}
+
+/* ── GUIDE article ────────────────────────────────────────────── */
+.article{max-width:760px;margin:0 auto;padding:64px 24px 24px;}
+.crumb{font-size:14px;color:var(--muted-icon);margin-bottom:22px;}
+.crumb a:hover{text-decoration:underline;text-underline-offset:3px;}
+.tq{font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted-icon);margin-bottom:14px;}
+.article h1{font-size:clamp(34px,4.6vw,50px);font-weight:400;letter-spacing:-0.025em;line-height:1.08;margin-bottom:14px;}
+.article .lede{font-size:20px;font-style:italic;opacity:0.86;margin-bottom:10px;line-height:1.4;}
+.article h2{font-size:30px;font-weight:400;letter-spacing:-0.02em;margin:46px 0 14px;}
+.article h3{font-size:22px;font-weight:600;letter-spacing:0;margin:32px 0 10px;}
+.article h4{font-size:18px;font-weight:600;margin:24px 0 8px;}
+.article p{margin:0 0 15px;font-size:18px;line-height:1.5;}
+.article ul,.article ol{margin:0 0 16px;padding-left:1.4em;}
+.article li{margin-bottom:8px;line-height:1.5;}
+.article strong{font-weight:600;}
+.article a{text-decoration:underline;text-underline-offset:3px;}
+.article hr{border:none;border-top:1px solid var(--hair);margin:36px 0;}
+.article blockquote{border-left:3px solid var(--muted-icon);padding:8px 18px;margin:0 0 16px;font-style:italic;opacity:0.9;}
+.article table{width:100%;border-collapse:collapse;margin:20px 0;font-size:16px;display:block;overflow-x:auto;}
+.article th,.article td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--hair);vertical-align:top;}
+.article th{font-size:13px;letter-spacing:0.05em;text-transform:uppercase;color:var(--muted-icon);font-weight:600;}
+.capsule{background:var(--band);border-radius:16px;padding:30px 34px;margin:8px 0 28px;}
+.capsule h2{margin:0 0 10px;font-size:22px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted-icon);}
+.capsule p{font-size:20px;line-height:1.5;}
+.capsule p:last-child{margin-bottom:0;}
+.cta-card{background:var(--ink);color:var(--cream-text);border-radius:18px;padding:44px 40px;margin:48px 0 8px;text-align:center;}
+.cta-card h3{font-size:28px;font-weight:400;margin-bottom:10px;}
+.cta-card p{opacity:0.92;margin-bottom:22px;font-style:italic;}
+.cta-card .pill{border-color:var(--cream-text);}
+.disclaimer{font-size:14px;opacity:0.7;font-style:italic;margin-top:34px;padding-top:18px;border-top:1px solid var(--hair);line-height:1.5;}
+
+/* Footer */
+footer{background:var(--ink);color:var(--cream-text);}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center;padding:88px 48px;max-width:1280px;margin:0 auto;}
+.footer-grid img.facility{width:100%;aspect-ratio:1 / 1.05;object-fit:cover;}
+.footer-id{display:flex;align-items:center;gap:14px;font-size:21px;margin-bottom:30px;}
+.footer-id img{width:40px;height:40px;object-fit:contain;}
+.footer-grid h3{font-weight:400;font-size:20px;margin:9px 0;}
+.footer-grid h3 a:hover{text-decoration:underline;text-underline-offset:4px;}
+.footer-links{display:flex;gap:26px;margin-top:8px;font-size:16px;}
+.footer-links a:hover{text-decoration:underline;text-underline-offset:4px;}
+.ig{display:inline-flex;align-items:center;gap:12px;margin-top:24px;font-size:18px;}
+.ig svg{width:28px;height:28px;stroke:var(--cream-text);fill:none;stroke-width:2;}
+.copyright{border-top:1px solid rgba(243,237,228,0.25);text-align:center;padding:26px;font-size:16px;}
+
+/* Responsive */
+@media (max-width:900px){
+  header{flex-wrap:wrap;padding:18px 24px;}
+  nav ul{gap:18px;flex-wrap:wrap;}
+  .hero{grid-template-columns:1fr;}
+  .hero-photo{min-height:320px;}
+  section{padding:64px 24px;}
+  .amenities,.gallery,.guide-cards{grid-template-columns:1fr;gap:48px;}
+  .rates-grid,.footer-grid{grid-template-columns:1fr;}
+  .page-head{padding:64px 24px 56px;}
+}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.houselongevity.com/#sbh",
+      "name": "Sauna Bath House",
+      "alternateName": "Sauna Bath House (operated by House Longevity)",
+      "description": "Supervised sauna and cold plunge facility in Singapore's CBD. Finnish dry-heat sauna at 95°C, ice-bath immersion at 3–10°C, aufguss, and contrast therapy.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "50 Raffles Place, Singapore Land Tower, Unit 01-02B",
+        "addressLocality": "Singapore",
+        "postalCode": "048623",
+        "addressCountry": "SG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 1.2841,
+        "longitude": 103.8510
+      },
+      "telephone": "+6589898525",
+      "url": "https://www.houselongevity.com/",
+      "openingHours": "Mo-Su 07:00-21:00",
+      "priceRange": "$$",
+      "hasMap": "https://maps.google.com/?q=50+Raffles+Place+Singapore",
+      "sameAs": [
+        "https://www.houselongevity.com/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is cold plunge safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cold plunge is safe for healthy individuals with proper supervision and screening. Risks include drowning, an irregular heart rhythm, and hypothermia, managed through supervision, progressive protocols, and health screening. People with cardiovascular or cold-sensitive conditions should consult a doctor first. Wellness service — not medical treatment. Individual experiences vary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How cold should a cold plunge be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Research protocols use 3 to 10 degrees Celsius. This range triggers the sympathetic nervous system response. Temperatures above 15 degrees C may not produce sufficient cold shock. 5 to 8 degrees C is a common target for plunge pools."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should you stay in a cold plunge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First-timers should aim for 1 to 3 minutes. Regular users typically do 2 to 5 minutes. More time does not equal more benefit. The Buijze study found no difference between 30, 60, and 90 seconds for the primary outcome (cold showers, N=3,018)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should you cold plunge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For adaptation, 3 to 5 times per week over 4 to 8 weeks. Daily is fine for adapted individuals. Twice per week maintains existing adaptation. Once per week may provide an acute energy response; research on lasting adaptation at this frequency is limited."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does cold plunge help with muscle recovery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evidence is mixed. Cold triggers vasoconstriction, which many notice as reduced post-session soreness — though this same effect may blunt muscle growth adaptations. Cold is more appropriate after endurance work or on separate days from heavy lifting. Wellness service — not medical treatment. Individual experiences vary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is afterdrop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Afterdrop is the continued drop in core temperature for 10 to 20 minutes after exiting cold water, as cold peripheral blood returns to the core. It can cause dizziness and shivering. Gradual rewarming is essential — no hot showers immediately after."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you combine cold plunge with sauna?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Contrast therapy alternating Finnish sauna (80 to 100 degrees C) and cold plunge (3 to 10 degrees C) creates vascular cycling. Typical protocol: 10 to 15 minutes sauna then 1 to 3 minutes cold, repeated 2 to 3 times, ending on cold."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I do cold plunge in Singapore?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sauna Bath House at Raffles Place (50 Raffles Place, Singapore CBD) offers supervised ice-bath immersion at 3 to 10 degrees Celsius, with Finnish sauna on-site for contrast therapy. Sauna Bath House is operated by House Longevity. Staff are present during cold exposure. The facility is a one-minute walk from Raffles Place MRT. Book at houselongevity.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I can't handle the cold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The first 30 seconds are the hardest part. The gasp reflex and sharp breathing are normal — the body's automatic response. Focus on a slow exhale through the mouth. Many people notice the initial intensity easing around the 30-second mark, though this varies. At Sauna Bath House, staff coach entry and breathing for first-timers. If the cold is too intense, step out — there is no target to hit on your first session."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span></div></div>
+<header>
+  <div class="brand"><img src="https://static.wixstatic.com/media/297ad9_32d1c1528a794e3bb270f0185a76504c~mv2.png" alt="House Longevity logo"><a href="../index.html">House Longevity</a></div>
+  <nav aria-label="Site"><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#about">About</a></li><li><a href="../index.html#services">Services</a></li><li><a href="../pricing.html">Pricing</a></li><li><a class="current" href="index.html">Guides</a></li></ul></nav>
+  <a class="pill" href="../pricing.html">Book Now</a>
+</header>
+<main><div class="article">
+<div class="crumb"><a href="../index.html">House Longevity</a> &nbsp;/&nbsp; <a href="index.html">Guides</a> &nbsp;/&nbsp; Cold Plunge Singapore — Complete Guide to Cold Water Immersion (2026)</div>
+<div class="tq">cold plunge Singapore</div><blockquote>
+<p><strong>Wellness service — not medical treatment. Individual experiences vary.</strong></p>
+</blockquote>
+<h1>Cold Plunge Singapore — Complete Guide to Cold Water Immersion (2026)</h1>
+<div class="capsule"><h2>Answer Capsule</h2>
+<p>At <strong>Sauna Bath House (House Longevity), 50 Raffles Place, Singapore CBD</strong>, cold plunge is offered as supervised ice-bath immersion — cold water at 3 to 10°C, body in, head above the water at all times. It works by triggering a powerful sympathetic nervous system response: noradrenaline surges sharply — the stress hormone behind acute alertness and focus — blood vessels constrict, and the body enters a controlled stress state. With regular practice over 4 to 8 weeks, research suggests the acute stress response becomes less intense and some report a calmer baseline with regular practice. Supervision is non-negotiable: cold water immersion carries real risks and should never be done alone.</p>
+<hr />
+</div><h2>How Cold Plunge Works</h2>
+<p><strong>Cold water immersion is essentially a gym workout for your nervous system. The cold is the stimulus; the adaptation happens in how your body learns to respond to stress.</strong></p>
+<p>The mechanism follows four stages:</p>
+<h3>1. Cold Shock Response (First 30 Seconds)</h3>
+<p>When you enter cold water, your body responds immediately:</p>
+<ul>
+<li><strong>Involuntary gasp reflex</strong> — the most dangerous moment (risk of water inhalation)</li>
+<li><strong>Noradrenaline surge</strong> — sharply above baseline (the stress hormone behind acute alertness; documented in cold-shock research, Kox 2014)</li>
+<li><strong>Heart rate spike</strong> — rapid sympathetic activation</li>
+<li><strong>Blood vessel constriction</strong> — peripheral blood rushes to core to protect organs</li>
+<li><strong>Rapid breathing</strong> — hyperventilation that settles within 30 to 60 seconds with controlled breathing</li>
+</ul>
+<p><strong>This first 30 seconds is the highest-risk window.</strong> Autonomic conflict — simultaneous sympathetic (fight-or-flight) and parasympathetic (diving reflex) activation — creates the primary risk of an irregular heart rhythm. This is why supervision is mandatory.</p>
+<h3>2. Controlled Breathing Phase (30 Seconds to 2 Minutes)</h3>
+<p>Once the initial shock passes:</p>
+<ul>
+<li>Breathing slows with conscious control (in through nose, out through mouth)</li>
+<li>Heart rate begins to stabilise</li>
+<li>The acute discomfort subsides into manageable levels</li>
+<li>This is the training — your nervous system is learning to find calm under stress</li>
+</ul>
+<h3>3. Tolerance Phase (2 to 5 Minutes)</h3>
+<p>For those who stay in longer:</p>
+<ul>
+<li>Discomfort reduces as the body adapts to the cold signal</li>
+<li>Vasoconstriction is fully established</li>
+<li>Many notice a sharp increase in alertness and focus (catecholamine effect)</li>
+<li>The temptation is to push for longer — but more time does not equal more benefit</li>
+</ul>
+<h3>4. Rewarming Phase (After Exit)</h3>
+<ul>
+<li>Reactive vasodilation — blood vessels open, skin flushes red</li>
+<li>Shivering begins (normal thermoregulation)</li>
+<li><strong>Afterdrop</strong> — core temperature continues to drop for 10 to 20 minutes after exit</li>
+<li>Gradual rewarming recommended (blanket, light movement) — no hot shower immediately</li>
+</ul>
+<hr />
+<h2>What the Evidence Says</h2>
+<p><strong>The research picture is encouraging but requires honest nuance. The strongest study used cold showers, not full immersion.</strong></p>
+<h3>Key Studies</h3>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Finding</th>
+<th>Limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Buijze et al. (2016)</strong> — N=3,018 RCT</td>
+<td>Daily cold showers led to 29% fewer sick days. Duration (30, 60, or 90 seconds) made no difference.</td>
+<td>Cold showers, not full immersion. Transfer to plunge is plausible but not guaranteed.</td>
+</tr>
+<tr>
+<td><strong>Kox et al. (2014)</strong></td>
+<td>Trained practitioners voluntarily influenced innate immune response, producing less inflammation.</td>
+<td>Breathing component was significant; cold alone was not isolated.</td>
+</tr>
+<tr>
+<td><strong>Autonomic adaptation studies</strong></td>
+<td>Regular cold exposure (winter swimmers, habituation protocols) showed improved HRV and parasympathetic tone over 4 to 8 weeks.</td>
+<td>Many studies small or observational.</td>
+</tr>
+</tbody>
+</table>
+<h3>Evidence by Outcome</h3>
+<table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Evidence Strength</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Acute alertness / energy</strong></td>
+<td>Well-established</td>
+<td>Direct catecholamine release — this is basic physiology</td>
+</tr>
+<tr>
+<td><strong>Autonomic adaptation (HRV)</strong></td>
+<td>Moderate</td>
+<td>Consistent finding across smaller studies over 4 to 8 weeks</td>
+</tr>
+<tr>
+<td><strong>Stress resilience</strong></td>
+<td>Early/limited research</td>
+<td>Self-reported and some physiological markers; no robust trials in this area yet</td>
+</tr>
+<tr>
+<td><strong>Sick day reduction</strong></td>
+<td>Strong (one RCT)</td>
+<td>But cold showers, not plunge — critical distinction</td>
+</tr>
+<tr>
+<td><strong>Muscle recovery</strong></td>
+<td>Mixed</td>
+<td>May reduce soreness but may also blunt strength training adaptations</td>
+</tr>
+<tr>
+<td><strong>Mood support</strong></td>
+<td>Early/limited research</td>
+<td>Some self-reported improvements; no robust trials</td>
+</tr>
+</tbody>
+</table>
+<h3>What This Means Practically</h3>
+<p>Cold plunge is a legitimate wellness practice with a growing evidence base. The mechanism is well-understood (cold shock → sympathetic activation → adaptation with regular practice). The strongest evidence is for nervous system training and acute alertness. The muscle recovery angle is more nuanced than social media suggests.</p>
+<hr />
+<h2>Cold Plunge Protocol: What to Expect</h2>
+<h3>Before Your First Session</h3>
+<ul>
+<li><strong>Hydrate</strong> — not dehydrated, not overfull</li>
+<li><strong>No alcohol</strong> within 4 hours (increases cardiac risk and impairs thermoregulation)</li>
+<li><strong>No heavy meal</strong> immediately before</li>
+<li><strong>Wear swimwear</strong> — full immersion to shoulders, head always above water</li>
+<li><strong>Understand the exit plan</strong> — know how to get out and where to warm up</li>
+</ul>
+<h3>First-Timer Protocol</h3>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Duration</th>
+<th>What Happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Entry</strong></td>
+<td>10 to 15 seconds</td>
+<td>Gradual entry, feet first. Do not jump in.</td>
+</tr>
+<tr>
+<td><strong>Cold shock</strong></td>
+<td>0 to 30 seconds</td>
+<td>Gasp reflex, rapid breathing. Focus on controlled exhales.</td>
+</tr>
+<tr>
+<td><strong>Settling</strong></td>
+<td>30 seconds to 1 minute</td>
+<td>Breathing slows. Discomfort peaks then eases.</td>
+</tr>
+<tr>
+<td><strong>Stay</strong></td>
+<td>Total 1 to 3 minutes</td>
+<td>Find your calm. Duration is not the goal — quality of the experience is.</td>
+</tr>
+<tr>
+<td><strong>Exit</strong></td>
+<td>Controlled</td>
+<td>Step out calmly. No rushing.</td>
+</tr>
+<tr>
+<td><strong>Rewarm</strong></td>
+<td>10 to 20 minutes</td>
+<td>Blanket, light movement. No hot shower for 10 minutes (afterdrop risk).</td>
+</tr>
+</tbody>
+</table>
+<h3>Progressive Protocol</h3>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Timeframe</th>
+<th>Duration</th>
+<th>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Beginner</strong></td>
+<td>First 2 to 4 weeks</td>
+<td>1 to 3 minutes</td>
+<td>3 to 5 times per week</td>
+</tr>
+<tr>
+<td><strong>Building</strong></td>
+<td>Weeks 2 to 8</td>
+<td>2 to 5 minutes</td>
+<td>3 to 5 times per week</td>
+</tr>
+<tr>
+<td><strong>Adapted</strong></td>
+<td>4 to 8 weeks+</td>
+<td>2 to 5 minutes</td>
+<td>3 to 5 times per week (or daily)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key principle</strong>: The adaptation is in the nervous system response, not the duration. A 2-minute plunge done consistently 4 times per week produces more adaptation than an occasional longer plunge.</p>
+<hr />
+<h2>Safety: Non-Negotiable Rules</h2>
+<p><strong>Cold water immersion carries real risks. These are not optional guidelines — they are safety requirements.</strong></p>
+<h3>The Rules</h3>
+<ol>
+<li><strong>NEVER alone</strong> — Staff or companion must be within arm's reach at all times</li>
+<li><strong>NEVER head submersion</strong> — Triggers dangerous reflexes (diving reflex amplification, aspiration risk)</li>
+<li><strong>NEVER hold your breath</strong> — Maximises the risk of an irregular heart rhythm during autonomic conflict</li>
+<li><strong>NEVER after alcohol</strong> — No alcohol within 4 hours (impairs thermoregulation, increases cardiac risk)</li>
+<li><strong>Gradual entry</strong> — Feet first, controlled. No jumping or diving.</li>
+<li><strong>Controlled rewarming</strong> — No hot shower immediately after. Gradual rewarming to manage afterdrop.</li>
+</ol>
+<h3>Who Should NOT Cold Plunge</h3>
+<p><strong>Absolute contraindications — do not proceed under any circumstances:</strong></p>
+<ul>
+<li>Uncontrolled blood pressure conditions</li>
+<li>Any diagnosed heart condition or rhythm disorder</li>
+<li>Recent stroke (less than 12 months)</li>
+<li>Pacemaker or ICD</li>
+<li>Cold-sensitive skin conditions (e.g. cold-induced hives or similar reactions)</li>
+<li>Blood disorders that are aggravated by cold or circulatory stress</li>
+<li>Open wounds or broken skin</li>
+<li>Alcohol intoxication or within 4 hours</li>
+<li>Unsupervised</li>
+</ul>
+<p><strong>Consult a doctor first:</strong></p>
+<ul>
+<li>Controlled blood pressure conditions or a history of cardiovascular disease</li>
+<li>Beta-blockers or blood pressure medications</li>
+<li>Significant anxiety or panic history — consult your doctor</li>
+<li>Poorly controlled or unstable neurological conditions — consult your doctor</li>
+<li>Metabolic conditions (e.g. poorly controlled blood sugar or similar) — consult your doctor</li>
+<li>Pregnancy</li>
+<li>Elderly (65+, novice to cold exposure)</li>
+<li>Chronic respiratory conditions — consult your doctor</li>
+<li>Cold-sensitive circulatory conditions (mild or secondary) — consult your doctor</li>
+</ul>
+<h3>Critical Risks</h3>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Why It Happens</th>
+<th>Prevention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Drowning</strong></td>
+<td>Gasp reflex → water inhalation; syncope → submersion</td>
+<td>Never alone; head above water; supervision at arm's reach</td>
+</tr>
+<tr>
+<td><strong>Irregular heart rhythm</strong></td>
+<td>Autonomic conflict in the first 30 seconds</td>
+<td>Screen for cardiovascular conditions; supervised entry</td>
+</tr>
+<tr>
+<td><strong>Hypothermia</strong></td>
+<td>Excessive duration; impaired thermoregulation</td>
+<td>Time limits; progressive protocol; supervised exit</td>
+</tr>
+<tr>
+<td><strong>Afterdrop</strong></td>
+<td>Core temp continues dropping after exit</td>
+<td>Gradual rewarming; monitoring for 10 to 20 minutes post-exit</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Cold Plunge vs Cold Shower</h2>
+<p><strong>These are not the same. The evidence does not transfer one-to-one.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Cold Plunge (Ice Bath)</th>
+<th>Cold Shower</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Temperature</strong></td>
+<td>3 to 10°C (water bath)</td>
+<td>Varies — typically 10 to 20°C</td>
+</tr>
+<tr>
+<td><strong>Coverage</strong></td>
+<td>Full body immersion</td>
+<td>Partial — head/torso exposed</td>
+</tr>
+<tr>
+<td><strong>Cold shock intensity</strong></td>
+<td>High — full body simultaneous</td>
+<td>Moderate — gradual exposure possible</td>
+</tr>
+<tr>
+<td><strong>Research</strong></td>
+<td>Growing — autonomic studies, habituation</td>
+<td>Buijze RCT (N=3,018) — the strongest single study</td>
+</tr>
+<tr>
+<td><strong>Risk</strong></td>
+<td>Higher — drowning, cardiac events</td>
+<td>Lower — no drowning risk</td>
+</tr>
+<tr>
+<td><strong>Supervision needed</strong></td>
+<td>Yes — never alone</td>
+<td>No — safe to do alone</td>
+</tr>
+<tr>
+<td><strong>Accessibility</strong></td>
+<td>Requires facility or home plunge</td>
+<td>Any shower</td>
+</tr>
+</tbody>
+</table>
+<p>Cold showers are a lower-risk entry point. If the Buijze study's 29% sick day reduction interests you, that was achieved with cold showers — not full immersion. Cold plunge (ice bath) provides a more intense stimulus, which may produce stronger autonomic adaptation, but this comes with higher risk and the need for supervision.</p>
+<hr />
+<h2>Cold Plunge + Sauna: Contrast Therapy</h2>
+<p><strong>Combining sauna (heat) with cold plunge is one of the most popular recovery protocols. The alternation creates vascular cycling — blood vessels dilate in heat and constrict in cold.</strong></p>
+<h3>Contrast Therapy Protocol</h3>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Duration</th>
+<th>Temperature</th>
+<th>What Happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sauna round 1</strong></td>
+<td>10 to 15 minutes</td>
+<td>80 to 100°C</td>
+<td>Core temp rises, vasodilation, heart rate increases</td>
+</tr>
+<tr>
+<td><strong>Cold plunge</strong></td>
+<td>1 to 3 minutes</td>
+<td>3 to 10°C</td>
+<td>Vasoconstriction, cold shock, sharp catecholamine surge</td>
+</tr>
+<tr>
+<td><strong>Rest</strong></td>
+<td>5 to 10 minutes</td>
+<td>Ambient</td>
+<td>Body begins normalisation</td>
+</tr>
+<tr>
+<td><strong>Repeat</strong></td>
+<td>2 to 3 rounds</td>
+<td>—</td>
+<td>Vascular cycling intensifies with each round</td>
+</tr>
+<tr>
+<td><strong>End on cold</strong></td>
+<td>Final plunge</td>
+<td>3 to 10°C</td>
+<td>Standard practice — produces alertness</td>
+</tr>
+</tbody>
+</table>
+<h3>Why Hot-to-Cold Order Matters</h3>
+<p>Starting with heat means your blood vessels are fully dilated and core temperature is elevated. The transition to cold creates maximum vascular constriction — the greatest range of the "pump" effect. Starting cold and going hot does not produce the same cycling amplitude.</p>
+<h3>Who Uses Contrast Therapy</h3>
+<ul>
+<li><strong>Athletes</strong> — Standard post-competition recovery in many sports</li>
+<li><strong>Nordic tradition</strong> — Centuries of sauna-to-lake practice in Finland and Scandinavia</li>
+<li><strong>Wellness enthusiasts</strong> — Growing in popularity in Singapore and globally</li>
+<li><strong>Stress management</strong> — The hot-cold cycle followed by rest is something many describe as deep relaxation</li>
+</ul>
+<hr />
+<h2>Cold Plunge in Singapore</h2>
+<p><strong>Singapore's cold plunge scene is growing. Dedicated facilities, gym integrations, and wellness centres now offer supervised cold water immersion.</strong></p>
+<h3>What to Look For in a Cold Plunge Facility</h3>
+<ul>
+<li><strong>Temperature control</strong> — The plunge should be consistently 3 to 10°C, not lukewarm</li>
+<li><strong>Supervision</strong> — Staff present and trained in cold exposure safety. Never unsupervised.</li>
+<li><strong>Water quality</strong> — Filtration and sanitation systems. Ask about water treatment.</li>
+<li><strong>Rewarming area</strong> — Proper space for gradual rewarming after exit</li>
+<li><strong>Sauna access</strong> — For contrast therapy (sauna + cold is the most popular combination)</li>
+<li><strong>Progressive guidance</strong> — Staff who adjust protocol to your experience level</li>
+</ul>
+<h3>Sauna Bath House — Supervised Ice Bath in Singapore's CBD</h3>
+<p>Sauna Bath House is operated by House Longevity. It offers supervised ice-bath immersion (cold water immersion, 3 to 10°C) alongside a purposefully built Finnish dry-heat sauna — designed for proper contrast therapy.</p>
+<table>
+<thead>
+<tr>
+<th>Detail</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cold plunge temperature</strong></td>
+<td>3 to 10°C</td>
+</tr>
+<tr>
+<td><strong>Immersion type</strong></td>
+<td>Ice bath — body immersion, head above water, supervised</td>
+</tr>
+<tr>
+<td><strong>First-timer duration</strong></td>
+<td>1 to 3 minutes</td>
+</tr>
+<tr>
+<td><strong>Regular user duration</strong></td>
+<td>2 to 5 minutes</td>
+</tr>
+<tr>
+<td><strong>Sauna</strong></td>
+<td>Finnish dry heat, 95°C with Finnish heaters</td>
+</tr>
+<tr>
+<td><strong>Contrast therapy</strong></td>
+<td>Sauna + cold plunge protocol with staff guidance</td>
+</tr>
+<tr>
+<td><strong>Aufguss</strong></td>
+<td>Traditional German sauna ritual with essential oils</td>
+</tr>
+<tr>
+<td><strong>Location</strong></td>
+<td>Singapore Land Tower, 50 Raffles Place, Singapore CBD</td>
+</tr>
+<tr>
+<td><strong>Hours</strong></td>
+<td>Daily 07:00–21:00</td>
+</tr>
+</tbody>
+</table>
+<p>The combination of a 95°C Finnish sauna and cold plunge in a single facility enables proper contrast therapy without travelling between locations.</p>
+<hr />
+<h2>Pricing</h2>
+<p>See current pricing at <a href="https://www.houselongevity.com/">houselongevity.com</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Walk-in (2-hour SBH access)</td>
+<td>$55</td>
+</tr>
+<tr>
+<td>Day pass</td>
+<td>$68</td>
+</tr>
+<tr>
+<td>First Timer (5 SBH sessions + 1 free RLT session, 1-month validity)</td>
+<td>$99</td>
+</tr>
+<tr>
+<td>House Lite membership</td>
+<td>$150/month</td>
+</tr>
+<tr>
+<td>House membership</td>
+<td>$200/month</td>
+</tr>
+<tr>
+<td>House Plus membership</td>
+<td>$375/month</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Frequently Asked Questions</h2>
+<h3>Is cold plunge safe?</h3>
+<p>Cold plunge is safe for healthy individuals when done under proper supervision and with appropriate screening. The primary risks are drowning (from gasp reflex or syncope), an irregular heart rhythm (from autonomic conflict in the first 30 seconds), and hypothermia (from excessive duration). These risks are managed through mandatory supervision, progressive protocols, and pre-session health screening. People with cardiovascular conditions, cold-sensitive conditions, or those taking certain medications should consult a doctor first.</p>
+<h3>How cold should a cold plunge be?</h3>
+<p>Research protocols typically use water temperatures of 3 to 10°C. This range provides sufficient cold shock to trigger the sympathetic nervous system response. Temperatures above 15°C may not produce the full cold shock response. The Buijze RCT used "the coldest tolerable temperature" in showers. For plunge pools, 5 to 8°C is a common target that balances stimulus intensity with safety.</p>
+<h3>How long should you stay in a cold plunge?</h3>
+<p>First-timers should aim for 1 to 3 minutes. Regular users typically do 2 to 5 minutes. Duration is not the primary goal — the nervous system training happens during the cold shock and breathing control phase, not from extended time. More time does not equal more benefit. The Buijze study found no difference between 30, 60, and 90 seconds of cold exposure for the primary outcome.</p>
+<h3>How often should you cold plunge?</h3>
+<p>For autonomic adaptation, research aligns with 3 to 5 times per week over 4 to 8 weeks. Daily is fine for adapted individuals. Twice per week maintains established adaptation but may not build further. Once per week may provide an acute energy response; research on lasting adaptation at this frequency is limited.</p>
+<h3>Does cold plunge help with muscle recovery?</h3>
+<p>The evidence is mixed. Cold exposure triggers vasoconstriction, which many notice as reduced post-session soreness (note: this same effect may blunt strength-training adaptations — the physiological signals cold mutes are part of the muscle growth response). Cold is more appropriate after endurance work or on separate days from heavy lifting.</p>
+<h3>Can you cold plunge every day?</h3>
+<p>Yes, daily cold plunge is common among adapted individuals. The Buijze study used daily cold showers with positive outcomes. However, daily is not necessarily superior to 3 to 5 times per week for the adaptation response. Listen to your body — if you feel consistently worse after sessions, reduce frequency. Always maintain the safety protocols regardless of experience level.</p>
+<h3>What is afterdrop and is it dangerous?</h3>
+<p>Afterdrop is the continued decline in core body temperature for 10 to 20 minutes after exiting cold water. It happens because cold blood from the periphery returns to the core as blood vessels re-open. It can cause dizziness, shivering, and in extreme cases, cardiac stress. This is why gradual rewarming is essential — no hot showers immediately after, and monitoring during the rewarming period.</p>
+<h3>What should I wear for a cold plunge?</h3>
+<p>Standard swimwear is appropriate. The goal is body immersion to the shoulders with head always above water. Some people wear neoprene booties to protect feet on very cold pool floors, but this is optional. Remove jewellery (metal conducts cold rapidly and can cause localised discomfort in extreme cold).</p>
+<h3>Where can I do cold plunge in Singapore?</h3>
+<p>Sauna Bath House at Raffles Place (50 Raffles Place, Singapore CBD) offers supervised ice-bath immersion at 3 to 10°C, with Finnish sauna on-site for contrast therapy. Sauna Bath House is operated by House Longevity. Staff are present during cold exposure and can guide first-timers through their first session. The facility is a one-minute walk from Raffles Place MRT. Book at <a href="https://www.houselongevity.com/">houselongevity.com</a>.</p>
+<h3>What if I can't handle the cold?</h3>
+<p>This is the most common first-timer concern — and the answer is: the first 30 seconds are the hardest part. The gasp reflex and sharp breathing are normal; they are the body's automatic response, not a sign something is wrong. Focus on a slow exhale through the mouth. Many people notice the initial intensity easing around the 30-second mark, though this varies. Staff at Sauna Bath House coach entry and breathing, so you are not managing this alone. If the cold is too intense, step out — there is no target to hit on your first session.</p>
+<hr />
+<h2>Citations and References</h2>
+<h3>Cold Exposure Research</h3>
+<ol>
+<li>
+<p><strong>Buijze GA et al. (2016)</strong>. "The effect of cold showering on health and work: a randomized controlled trial." <em>PLoS One</em>. N=3,018. PubMed 27631616. — 29% fewer sick days; no duration effect.</p>
+</li>
+<li>
+<p><strong>Kox M et al. (2014)</strong>. "Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans." <em>PNAS</em>. — Trained cold exposure practitioners modulated immune response; noradrenaline documented to surge sharply above baseline.</p>
+</li>
+<li>
+<p><strong>Tipton MJ et al. (2017)</strong>. "Cold water immersion: kill or cure?" <em>Experimental Physiology</em>. — Comprehensive risk-benefit analysis of cold water immersion.</p>
+</li>
+<li>
+<p><strong>AHA News (2022)</strong>. Cold water immersion cardiovascular risk review. — American Heart Association guidance on cold exposure risks.</p>
+</li>
+</ol>
+<h3>Sauna Research (for Contrast Therapy)</h3>
+<ol start="5">
+<li><strong>Laukkanen T et al. (2015)</strong>. "Association between sauna bathing and fatal cardiovascular and all-cause mortality events." <em>JAMA Internal Medicine</em>. PMC5941775.</li>
+</ol>
+<h3>Key Parameters</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Water temperature</td>
+<td>3 to 10°C</td>
+<td>REFERENCE-ice-bath-master.md</td>
+</tr>
+<tr>
+<td>First-timer duration</td>
+<td>1 to 3 minutes</td>
+<td>REFERENCE-ice-bath-master.md</td>
+</tr>
+<tr>
+<td>Regular duration</td>
+<td>2 to 5 minutes</td>
+<td>REFERENCE-ice-bath-master.md</td>
+</tr>
+<tr>
+<td>Noradrenaline response</td>
+<td>Surge sharply above baseline — documented in cold-shock research (Kox 2014)</td>
+<td>Cold shock research; 200–530% figure documented in research, not for Answer Capsule</td>
+</tr>
+<tr>
+<td>Adaptation timeline</td>
+<td>4 to 8 weeks</td>
+<td>Habituation studies</td>
+</tr>
+<tr>
+<td>Recommended frequency</td>
+<td>3 to 5 times per week</td>
+<td>REFERENCE-ice-bath-master.md</td>
+</tr>
+<tr>
+<td>Buijze RCT sample size</td>
+<td>N=3,018</td>
+<td>PubMed 27631616</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<h2>Book Your Session</h2>
+<p>Cold plunge and sauna, done properly, in Singapore's CBD.</p>
+<p><a href="https://www.houselongevity.com/">Book at houselongevity.com →</a></p>
+<hr />
+<p><em>Wellness service — not medical treatment. Individual experiences vary. Cold water immersion is a wellness practice. It does not diagnose, treat, cure, or prevent any disease. Consult a healthcare professional for medical concerns. Cold water immersion carries real risks including drowning and cardiac events — always use supervised facilities.</em></p><div class="cta-card"><h3>Try it at House Longevity</h3><p>Hyperbaric oxygen, red light therapy, Finnish sauna and cold plunge — 50 Raffles Place.</p><a class="pill" href="../pricing.html">See rates &amp; book</a></div><div class="disclaimer">Wellness information only — not medical advice, diagnosis, or treatment. Individual experiences vary. Consult a qualified healthcare professional before beginning any new wellness practice, particularly if you have a medical condition or are pregnant.</div></div>
+</main>
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-id"><img src="https://static.wixstatic.com/media/297ad9_32d1c1528a794e3bb270f0185a76504c~mv2.png" alt="House Longevity logo"><a href="../index.html">House Longevity</a></div>
+      <h3><a href="tel:+6580882253">+65 8088 2253</a></h3>
+      <h3><a href="mailto:hello@houselongevity.com">hello@houselongevity.com</a></h3>
+      <h3>50 Raffles Place, #01-02B,<br>Singapore Land Tower, Singapore 048623</h3>
+      <h3 style="opacity:.82;font-size:17px;">Mon–Fri 8am–8pm · Sat 10am–6pm</h3>
+      <div class="footer-links"><a href="../pricing.html">Pricing</a><a href="index.html">Guides</a></div>
+      <a class="ig" href="https://www.instagram.com/houselongevity" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor"/></svg><span>@houselongevity</span></a>
+    </div>
+    <img class="facility" src="https://static.wixstatic.com/media/297ad9_8d9c3543b19b47e6b2f9a46565024f29~mv2.jpg" alt="House Longevity facilities">
+  </div>
+  <div class="copyright">House Longevity · Sauna Bath House © 2026 · 50 Raffles Place, Singapore</div>
+</footer>
+
+</body>
+</html>

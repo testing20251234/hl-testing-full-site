@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sauna for Recovery — What the Science Says</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#493020; --base:#f8f5f2; --band:#efe9dd; --cream-text:#f3ede4;
+  --muted-icon:#a4937e; --hair:rgba(73,48,32,0.18);
+  --serif:"EB Garamond","Iowan Old Style",Charter,Georgia,serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--serif);background:var(--base);color:var(--ink);font-size:18px;line-height:1.3;letter-spacing:-0.01em;}
+img{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+
+/* Marquee */
+.marquee{background:var(--band);overflow:hidden;padding:14px 0;white-space:nowrap;}
+.marquee-track{display:inline-block;animation:slide 32s linear infinite;}
+.marquee-track span{font-size:15px;letter-spacing:0.01em;padding:0 18px;}
+.marquee-track span::after{content:"\25AA";font-size:9px;vertical-align:2px;padding-left:36px;opacity:0.85;}
+@keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* Header */
+header{background:var(--ink);color:var(--cream-text);display:flex;align-items:center;justify-content:space-between;padding:22px 48px;gap:24px;}
+.brand{display:flex;align-items:center;gap:14px;font-size:21px;}
+.brand img{width:36px;height:36px;object-fit:contain;}
+nav ul{display:flex;list-style:none;gap:34px;}
+nav a{font-size:16.5px;opacity:0.92;}
+nav a:hover,nav a.current{opacity:1;text-decoration:underline;text-underline-offset:5px;}
+.pill{display:inline-block;border:1px solid var(--cream-text);border-radius:100px;padding:9px 26px;font-size:15.5px;transition:background .25s,color .25s;}
+.pill:hover{background:var(--cream-text);color:var(--ink);}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:82vh;}
+.hero-text{position:relative;background:url("https://static.wixstatic.com/media/11062b_e694bf88d61f44d38404501277bef8ed~mv2.jpg") center/cover no-repeat;color:var(--cream-text);display:flex;flex-direction:column;justify-content:center;padding:72px 64px;}
+.hero-text::before{content:"";position:absolute;inset:0;background:rgba(50,32,20,0.40);}
+.hero-text>*{position:relative;}
+.hero-text h1{font-size:clamp(44px,5.8vw,72px);font-weight:400;letter-spacing:-0.03em;line-height:1.05;max-width:9.5em;}
+.hero-text p{margin:26px 0 36px;max-width:30em;font-size:17.5px;line-height:1.45;opacity:0.95;}
+.hero-photo{background:url("https://static.wixstatic.com/media/297ad9_1e2eac3dbe2e446b81f18cb9662e33dbf000.jpg") center/cover no-repeat;}
+
+/* Sections */
+section{padding:96px 48px;}
+h2{font-size:clamp(36px,4.2vw,52px);font-weight:400;letter-spacing:-0.02em;line-height:1.1;}
+.centered{text-align:center;}
+.intro{font-style:italic;font-weight:500;max-width:46em;margin:26px auto 0;line-height:1.45;}
+
+/* Services / amenities grid */
+.amenities{max-width:1080px;margin:70px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:64px 48px;text-align:center;}
+.amenities .rule{grid-column:1 / -1;border-top:1px solid var(--ink);opacity:0.5;}
+.amenity svg{width:64px;height:64px;margin:0 auto 26px;stroke:var(--muted-icon);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;opacity:0.85;}
+.amenity .name{font-size:23px;}
+.amenity .sub{font-size:18px;margin-top:6px;font-style:italic;}
+
+/* Dark gallery */
+.dark{background:var(--ink);color:var(--cream-text);}
+.dark h2{text-align:center;margin-bottom:60px;}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1280px;margin:0 auto;}
+.gallery img{width:100%;aspect-ratio:3 / 4;object-fit:cover;}
+
+/* Rates teaser band */
+.band{background:var(--band);}
+.band h2{max-width:1240px;margin:0 auto 18px;}
+.band .lead{max-width:1240px;margin:0 auto 48px;font-style:italic;font-size:20px;}
+.rates-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;}
+.rates-grid>img{width:100%;aspect-ratio:8 / 7;object-fit:cover;}
+.offer{padding:24px 0;}
+.offer+.offer{border-top:1px solid var(--hair);}
+.offer h3{font-size:21px;font-weight:600;letter-spacing:0;}
+.offer p{font-style:italic;font-size:18px;margin-top:12px;line-height:1.4;}
+.buy{display:inline-block;background:var(--ink);color:var(--cream-text);border-radius:100px;padding:9px 28px;font-size:16px;margin-top:16px;transition:opacity .25s;}
+.buy:hover{opacity:0.85;}
+.ghost{display:inline-block;border:1px solid var(--ink);border-radius:100px;padding:9px 28px;font-size:16px;transition:background .25s,color .25s;}
+.ghost:hover{background:var(--ink);color:var(--cream-text);}
+
+/* Guides teaser */
+.guide-cards{max-width:1180px;margin:60px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.gcard{background:var(--base);border:1px solid var(--hair);border-radius:16px;padding:30px 30px 34px;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s;}
+.gcard:hover{box-shadow:0 10px 30px rgba(73,48,32,0.12);transform:translateY(-3px);}
+.gcard .gk{font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted-icon);}
+.gcard .gt{font-size:23px;margin-top:14px;line-height:1.18;}
+.gcard .gmeta{font-size:15px;font-style:italic;margin-top:14px;opacity:0.8;}
+.gcard .gmore{margin-top:auto;padding-top:20px;font-size:15px;text-decoration:underline;text-underline-offset:4px;}
+
+/* ── PRICING page ─────────────────────────────────────────────── */
+.page-head{background:var(--ink);color:var(--cream-text);padding:88px 48px 80px;text-align:center;}
+.page-head h1{font-size:clamp(40px,5vw,64px);font-weight:400;letter-spacing:-0.03em;line-height:1.05;}
+.page-head p{margin:22px auto 0;max-width:40em;font-size:18px;font-style:italic;opacity:0.94;}
+.banner{background:#f3e7d6;border-bottom:1px solid var(--hair);color:var(--ink);text-align:center;padding:13px 24px;font-size:15px;}
+.banner strong{font-weight:600;}
+.price-wrap{max-width:1080px;margin:0 auto;}
+.price-group{margin-top:78px;}
+.price-group:first-child{margin-top:0;}
+.price-group>h2{font-size:34px;margin-bottom:8px;}
+.price-group>.gsub{font-style:italic;font-size:18px;opacity:0.82;margin-bottom:30px;max-width:52em;}
+.ptable{width:100%;border-collapse:collapse;}
+.ptable th,.ptable td{text-align:left;padding:16px 14px;border-bottom:1px solid var(--hair);vertical-align:top;}
+.ptable th{font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted-icon);font-weight:600;font-family:var(--serif);}
+.ptable .nm{font-size:20px;font-weight:600;}
+.ptable .dt{font-size:15.5px;font-style:italic;opacity:0.82;margin-top:5px;line-height:1.35;}
+.ptable .price{font-size:21px;white-space:nowrap;}
+.ptable .member{font-size:14px;opacity:0.7;white-space:nowrap;}
+.ptable td.right{text-align:right;}
+.buy-sm{display:inline-block;background:var(--ink);color:var(--cream-text);border-radius:100px;padding:7px 20px;font-size:14.5px;white-space:nowrap;transition:opacity .25s;}
+.buy-sm:hover{opacity:0.85;}
+.buy-sm.soon{background:transparent;color:var(--muted-icon);border:1px solid var(--hair);}
+.tag{display:inline-block;font-size:12px;letter-spacing:0.04em;text-transform:uppercase;border:1px solid var(--hair);border-radius:100px;padding:2px 11px;margin-left:8px;vertical-align:2px;color:var(--muted-icon);}
+.finehead{margin-top:78px;font-size:26px;}
+.fine{font-size:15.5px;line-height:1.5;opacity:0.82;margin-top:14px;max-width:60em;}
+.fine li{margin:0 0 8px 1.2em;}
+
+/* ── GUIDE article ────────────────────────────────────────────── */
+.article{max-width:760px;margin:0 auto;padding:64px 24px 24px;}
+.crumb{font-size:14px;color:var(--muted-icon);margin-bottom:22px;}
+.crumb a:hover{text-decoration:underline;text-underline-offset:3px;}
+.tq{font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted-icon);margin-bottom:14px;}
+.article h1{font-size:clamp(34px,4.6vw,50px);font-weight:400;letter-spacing:-0.025em;line-height:1.08;margin-bottom:14px;}
+.article .lede{font-size:20px;font-style:italic;opacity:0.86;margin-bottom:10px;line-height:1.4;}
+.article h2{font-size:30px;font-weight:400;letter-spacing:-0.02em;margin:46px 0 14px;}
+.article h3{font-size:22px;font-weight:600;letter-spacing:0;margin:32px 0 10px;}
+.article h4{font-size:18px;font-weight:600;margin:24px 0 8px;}
+.article p{margin:0 0 15px;font-size:18px;line-height:1.5;}
+.article ul,.article ol{margin:0 0 16px;padding-left:1.4em;}
+.article li{margin-bottom:8px;line-height:1.5;}
+.article strong{font-weight:600;}
+.article a{text-decoration:underline;text-underline-offset:3px;}
+.article hr{border:none;border-top:1px solid var(--hair);margin:36px 0;}
+.article blockquote{border-left:3px solid var(--muted-icon);padding:8px 18px;margin:0 0 16px;font-style:italic;opacity:0.9;}
+.article table{width:100%;border-collapse:collapse;margin:20px 0;font-size:16px;display:block;overflow-x:auto;}
+.article th,.article td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--hair);vertical-align:top;}
+.article th{font-size:13px;letter-spacing:0.05em;text-transform:uppercase;color:var(--muted-icon);font-weight:600;}
+.capsule{background:var(--band);border-radius:16px;padding:30px 34px;margin:8px 0 28px;}
+.capsule h2{margin:0 0 10px;font-size:22px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted-icon);}
+.capsule p{font-size:20px;line-height:1.5;}
+.capsule p:last-child{margin-bottom:0;}
+.cta-card{background:var(--ink);color:var(--cream-text);border-radius:18px;padding:44px 40px;margin:48px 0 8px;text-align:center;}
+.cta-card h3{font-size:28px;font-weight:400;margin-bottom:10px;}
+.cta-card p{opacity:0.92;margin-bottom:22px;font-style:italic;}
+.cta-card .pill{border-color:var(--cream-text);}
+.disclaimer{font-size:14px;opacity:0.7;font-style:italic;margin-top:34px;padding-top:18px;border-top:1px solid var(--hair);line-height:1.5;}
+
+/* Footer */
+footer{background:var(--ink);color:var(--cream-text);}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center;padding:88px 48px;max-width:1280px;margin:0 auto;}
+.footer-grid img.facility{width:100%;aspect-ratio:1 / 1.05;object-fit:cover;}
+.footer-id{display:flex;align-items:center;gap:14px;font-size:21px;margin-bottom:30px;}
+.footer-id img{width:40px;height:40px;object-fit:contain;}
+.footer-grid h3{font-weight:400;font-size:20px;margin:9px 0;}
+.footer-grid h3 a:hover{text-decoration:underline;text-underline-offset:4px;}
+.footer-links{display:flex;gap:26px;margin-top:8px;font-size:16px;}
+.footer-links a:hover{text-decoration:underline;text-underline-offset:4px;}
+.ig{display:inline-flex;align-items:center;gap:12px;margin-top:24px;font-size:18px;}
+.ig svg{width:28px;height:28px;stroke:var(--cream-text);fill:none;stroke-width:2;}
+.copyright{border-top:1px solid rgba(243,237,228,0.25);text-align:center;padding:26px;font-size:16px;}
+
+/* Responsive */
+@media (max-width:900px){
+  header{flex-wrap:wrap;padding:18px 24px;}
+  nav ul{gap:18px;flex-wrap:wrap;}
+  .hero{grid-template-columns:1fr;}
+  .hero-photo{min-height:320px;}
+  section{padding:64px 24px;}
+  .amenities,.gallery,.guide-cards{grid-template-columns:1fr;gap:48px;}
+  .rates-grid,.footer-grid{grid-template-columns:1fr;}
+  .page-head{padding:64px 24px 56px;}
+}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does sauna help muscle recovery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Research suggests that sauna use at 80–100°C supports several recovery mechanisms: increased blood flow to muscles, heat shock protein activation supporting cellular maintenance and protein-repair processes, reduced perceived muscle tension, and a parasympathetic nervous system shift toward recovery mode. Many regular users report reduced soreness and improved perceived recovery after training. Individual results vary. Wellness service — not medical treatment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I sauna before or after a workout?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most research and established practice supports sauna use after a workout, not before. Post-exercise sauna capitalises on the recovery window — blood flow is already elevated, and heat shock protein activation may complement the body's natural processes. Sauna before exercise risks dehydration and fatigue that could impair training performance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should a sauna session be for recovery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A recovery-focused sauna session typically involves 15–20 minutes per round, for 1–3 rounds, with 5–10 minute cool-down breaks between rounds. First-timers should start with a single 10–15 minute round. Consistency across weeks matters more than any single session's duration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is sauna or ice bath better for recovery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They serve different functions and work best together. Sauna supports cardiovascular conditioning, heat shock protein activation, and deep relaxation. Cold water immersion triggers a significant noradrenaline increase documented in cold-immersion research and acute alertness. Contrast therapy — sauna followed by cold plunge — combines both and has been proposed to support circulation in ways that either modality alone may not replicate. Wellness service — not medical treatment. Individual experiences vary."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should you use a sauna for recovery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Finnish research found the strongest cardiovascular associations at 4–7 sauna sessions per week. Two to three sessions per week is a solid practice — many describe an easier wind-down and improved relaxation over time, though individual experiences vary. Once per week provides some benefit but is slower to build cumulative effects. Consistency over time is more important than any single session. Wellness service — not medical treatment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What temperature should a sauna be for health benefits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The major research supporting sauna's cardiovascular and recovery associations was conducted at 80–100°C — the temperature range of a traditional Finnish dry-heat sauna. This produces meaningful core temperature elevation, elevated heart rate, and robust heat shock protein activation. For recovery-focused use, research points to 80–100°C."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I combine sauna with cold plunge for recovery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — contrast therapy (sauna at 80–100°C followed by cold plunge at 3–10°C) is a widely practised recovery protocol. Start with 15–20 minutes of sauna, follow with 1–3 minutes of cold immersion, rest 5–10 minutes, repeat 2–3 rounds. The hot-to-cold sequence has been proposed to support circulation — the order matters. Wellness service — not medical treatment. Individual experiences vary."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I find a 95°C sauna in Singapore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sauna Bath House in Singapore CBD operates at 95°C — a purposefully built traditional Finnish dry-heat sauna with electric heater and stones. Located one minute from Raffles Place MRT station, open 7am–9pm daily with walk-in access. Cold plunge available for contrast therapy. See current pricing at https://www.houselongevity.com/."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is sauna safe for everyone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sauna is a wellness practice suitable for many people, but individual circumstances vary. Consult a healthcare professional before starting a sauna routine if you have any health concerns or are unsure whether heat exposure is appropriate for you. Exit immediately if you feel dizzy, nauseous, or unwell. Wellness service — not medical treatment."
+      }
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Sauna Bath House",
+  "description": "Dedicated traditional Finnish dry-heat sauna facility at 95°C in Singapore CBD. Operated by House Longevity. Contrast therapy, cold plunge, and aufguss programme available.",
+  "url": "https://www.houselongevity.com/",
+  "telephone": "+65 8989 8525",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "50 Raffles Place, Singapore Land Tower, Unit 01-02B",
+    "addressLocality": "Singapore",
+    "postalCode": "048623",
+    "addressCountry": "SG"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 1.2841,
+    "longitude": 103.8510
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "07:00",
+      "closes": "21:00"
+    }
+  ],
+  "priceRange": "$$",
+  "hasMap": "https://www.houselongevity.com/",
+  "sameAs": ["https://www.houselongevity.com/"]
+}</script>
+</head>
+<body>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span><span>Hyperbaric Oxygen · Red Light Therapy · Finnish Sauna · Cold Plunge · Daily Aufguss</span></div></div>
+<header>
+  <div class="brand"><img src="https://static.wixstatic.com/media/297ad9_32d1c1528a794e3bb270f0185a76504c~mv2.png" alt="House Longevity logo"><a href="../index.html">House Longevity</a></div>
+  <nav aria-label="Site"><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#about">About</a></li><li><a href="../index.html#services">Services</a></li><li><a href="../pricing.html">Pricing</a></li><li><a class="current" href="index.html">Guides</a></li></ul></nav>
+  <a class="pill" href="../pricing.html">Book Now</a>
+</header>
+<main><div class="article">
+<div class="crumb"><a href="../index.html">House Longevity</a> &nbsp;/&nbsp; <a href="index.html">Guides</a> &nbsp;/&nbsp; Sauna for Recovery — What the Science Says</div>
+<blockquote>
+<p><strong>DISCLAIMER: Wellness service — not medical treatment. Individual experiences vary.</strong></p>
+</blockquote>
+<hr />
+<h1>Sauna for Recovery — What the Science Says</h1>
+<h2>Publishing Notes</h2>
+<ul>
+<li><strong>Target URL</strong>: <code>/guides/sauna-recovery-benefits</code></li>
+<li><strong>H1</strong>: Sauna for Recovery — What the Science Says</li>
+<li><strong>Meta title</strong>: Sauna for Recovery — What the Science Says | Sauna Bath House Singapore</li>
+<li><strong>Meta description</strong>: Research suggests regular sauna use at 80–100°C is associated with cardiovascular health markers in observational research, activates heat shock proteins, and may aid post-workout recovery. Complete science guide with protocols and Singapore options.</li>
+<li><strong>Word count target</strong>: 2,000–2,500 (deep content section)</li>
+<li><strong>Internal links</strong>: Link to aufguss guide, infrared vs traditional guide, sauna vs ice bath guide (when published)</li>
+<li><strong>Schema</strong>: FAQPage + LocalBusiness (see bottom of document)</li>
+</ul>
+<hr />
+<div class="capsule"><h2>Answer Capsule</h2>
+<p>Sauna Bath House (House Longevity), 50 Raffles Place, Singapore CBD, runs a purposefully built Finnish traditional dry-heat sauna at 95°C — the temperature range at the centre of recovery-focused sauna research. Research suggests that regular sauna use at 80–100°C is associated with cardiovascular health markers, heat shock protein activation, and improved post-exercise recovery. A landmark 20-year Finnish study of over 2,000 men found that frequent sauna users showed a different cardiovascular-risk profile in the cohort compared to occasional users. For recovery-focused sauna use in Singapore, traditional dry-heat saunas operating at 80–100°C are the range most studied for these associations.</p>
+<p><em>Wellness service — not medical treatment. Individual experiences vary.</em></p>
+<hr />
+</div><h2>Deep Content</h2>
+<h3>Does Sauna Help Recovery? What the Research Shows</h3>
+<p>When your body is exposed to high ambient heat in a sauna at 80–100°C, three systems come under controlled stress: your cardiovascular system, your thermoregulatory system, and your hydration balance. Researchers describe this as a "voluntary fever" — a deliberate, time-limited heat stress that triggers a cascade of protective responses.</p>
+<p>Your core temperature rises by 1–2°C over a session. Your heart rate increases 50–100% above resting — equivalent to moderate cardiovascular exercise. Blood vessels dilate, circulation increases, and cells begin producing heat shock proteins (HSPs), which help protect cellular machinery during and after stress. After the initial heat stress, a strong parasympathetic (rest-and-recover) response follows — the deep calm that sauna users commonly describe.</p>
+<p>These responses are well-documented biological mechanisms. The question for recovery is whether repeating these responses regularly produces lasting benefits. The strongest evidence comes from large-scale population studies.</p>
+<p><strong>Mini answer capsule</strong>: Sauna exposes the body to controlled heat stress at 80–100°C, triggering cardiovascular conditioning, heat shock protein production, and a parasympathetic recovery response. These mechanisms are well-documented and form the basis for sauna's association with recovery benefits.</p>
+<hr />
+<h3>Cardiovascular Benefits — The Laukkanen Studies</h3>
+<p>The strongest evidence for sauna and health comes from Laukkanen et al., a series of studies following over 2,000 Finnish men for more than 20 years — one of the longest-running sauna research programmes in the world.</p>
+<p>Key findings from this body of research:</p>
+<ul>
+<li><strong>Frequency matters.</strong> Men who used a sauna 4–7 times per week showed a different cardiovascular-risk profile in the cohort compared to those who used a sauna once per week (Laukkanen et al., PMC5941775).</li>
+<li><strong>Dose-dependent association.</strong> The associations were not all-or-nothing — more frequent use was associated with stronger cardiovascular associations, suggesting a cumulative pattern.</li>
+<li><strong>Cardiovascular measures.</strong> Regular sauna use has been associated with differences in resting cardiovascular measures (observational) in population-level data.</li>
+<li><strong>Overall mortality.</strong> The studies found associations between frequent sauna use and all-cause mortality outcomes in this cohort.</li>
+</ul>
+<p><strong>Critical context</strong>: These are observational associations in a research cohort — not a clinical finding for any individual. Finnish sauna users may also have other healthy habits (regular exercise, moderate alcohol intake, strong social connections). The studies demonstrate association, not causation. However, the consistency of findings across multiple studies and the dose-dependent pattern make the evidence noteworthy.</p>
+<p><strong>Note on the 2025 review</strong>: A narrative review referencing consolidated Finnish cohort findings has been cited in discussions of cardiovascular associations; readers wishing to explore the primary literature are directed to Laukkanen et al. (PMC5941775; JAMA Internal Medicine, 2015) as the verified sources.</p>
+<p><strong>Mini answer capsule</strong>: The Laukkanen studies — following over 2,000 men for 20+ years — found that frequent sauna users (4–7 sessions per week) showed a different cardiovascular-risk profile in the cohort compared to occasional users. These are observational associations, not proven causation, but the consistency across studies is noteworthy.</p>
+<hr />
+<h3>How Heat Shock Proteins Support the Body After Exercise</h3>
+<p>When cells sense heat stress, they produce a family of protective proteins called heat shock proteins (HSPs). These molecular chaperones play several roles relevant to recovery:</p>
+<ul>
+<li><strong>Protein protection.</strong> HSPs help prevent other proteins from unfolding or clumping under stress — essentially protecting cellular machinery during and after exercise.</li>
+<li><strong>Cellular maintenance and protein-repair processes.</strong> HSPs assist in the maintenance of damaged proteins, supporting the cell's natural maintenance processes.</li>
+<li><strong>Cross-protection.</strong> HSPs activated by heat stress may provide cross-protection against other stressors, including exercise-induced muscle stress.</li>
+</ul>
+<p>The HSP response is well-established as a biological mechanism. Research suggests that the magnitude of the HSP response correlates with the temperature and duration of heat exposure, which is why sauna temperature matters — the 80–100°C range of a traditional dry-heat sauna produces a meaningfully different physiological environment compared to lower-temperature modalities.</p>
+<p>Heat shock protein activation is one reason researchers have studied sauna as a complement to exercise recovery. The proteins activated during a sauna session may support the same maintenance processes that the body uses to recover from training.</p>
+<p><strong>Mini answer capsule</strong>: Heat shock proteins (HSPs) are activated when cells experience heat stress. These protective proteins support cellular maintenance and protein-repair processes and may complement post-exercise recovery. Traditional saunas at 80–100°C produce the temperature range associated with meaningful HSP activation.</p>
+<hr />
+<h3>Sauna for Post-Workout Recovery</h3>
+<p>Many athletes and regular exercisers use sauna as part of their recovery routine. Research points to several mechanisms that may be active in post-workout recovery:</p>
+<ul>
+<li><strong>Increased blood flow.</strong> Heat-induced vasodilation increases circulation to muscles, which may support nutrient delivery and waste removal during the recovery window.</li>
+<li><strong>Muscle relaxation.</strong> High ambient heat promotes muscle relaxation and may reduce perceived tension and stiffness.</li>
+<li><strong>Reduced perceived soreness.</strong> Some research suggests that post-exercise sauna use may reduce the perceived severity of delayed onset muscle soreness, though evidence is mixed and individual responses vary.</li>
+<li><strong>Parasympathetic shift.</strong> Sauna triggers a rest-and-recover nervous system response, which may support the body's transition from exercise stress to recovery mode.</li>
+</ul>
+<p>People who use sauna regularly after training commonly report reduced muscle soreness, many describe winding down more easily on sauna days — individual experiences vary — and a general sense that recovery feels different. While individual results vary, the pattern is consistent enough across user populations to be noteworthy.</p>
+<p><strong>Timing note</strong>: Most recovery-focused sauna users find that a session within a few hours of training works well. The post-exercise window is when blood flow and HSP activation may complement the body's natural processes.</p>
+<p><strong>Mini answer capsule</strong>: Post-workout sauna use is associated with increased blood flow to muscles, reduced muscle tension, and a nervous system shift toward recovery mode. Many regular users report reduced soreness and describe winding down more easily on training days — individual experiences vary.</p>
+<hr />
+<h3>Contrast Therapy: Sauna + Cold Plunge Protocol</h3>
+<p>Contrast therapy — alternating between hot sauna and cold water immersion — is one of the most widely practised recovery protocols in athletic and wellness settings. The combination leverages two complementary stress responses.</p>
+<p><strong>The sequence matters: hot first, then cold.</strong></p>
+<ol>
+<li><strong>Sauna (hot phase, 15–20 minutes at 80–100°C)</strong>: Vasodilation, increased heart rate, HSP activation, deep muscle warming.</li>
+<li><strong>Cold plunge (cold phase, 1–3 minutes at 3–10°C)</strong>: Vasoconstriction, a significant noradrenaline increase documented in cold-immersion research, alertness, reduced perceived soreness.</li>
+<li><strong>Rest (5–10 minutes)</strong>: Allow the body to normalise. Hydrate.</li>
+<li><strong>Repeat 2–3 rounds</strong> for a full contrast therapy session.</li>
+</ol>
+<p><strong>Why hot-to-cold order matters</strong>: Starting with heat dilates blood vessels and warms tissues. Following with cold constricts vessels and drives blood toward the core. This "vascular pump" effect has been proposed to support circulation in ways that either modality alone may not replicate. Starting cold and going hot reverses the effect and feels less beneficial according to most practitioners.</p>
+<p>Research on cold water immersion documents a significant noradrenaline increase during cold exposure, contributing to the alertness and energy people report after contrast therapy. When combined with the deep relaxation and HSP activation from sauna, the result is a recovery protocol that addresses both the muscular and neurological dimensions of recovery.</p>
+<p><strong>Important caveat</strong>: Cold exposure immediately after strength training may blunt muscle protein synthesis — the inflammatory response after lifting is part of how muscles grow. For strength-focused people, spacing cold exposure 4–6 hours from training is worth considering. Sauna alone does not carry this concern.</p>
+<p><strong>Mini answer capsule</strong>: Contrast therapy alternates sauna (80–100°C) with cold plunge (3–10°C) in a hot-to-cold sequence. The combination has been proposed to support circulation, activates heat shock proteins, triggers a significant noradrenaline response, and may support both muscular and neurological recovery. Hot first, then cold — the order matters.</p>
+<hr />
+<h3>How Hot Does a Sauna Need to Be?</h3>
+<p>Not all saunas are equal for recovery. Temperature is the primary variable that determines the physiological response.</p>
+<p><strong>Traditional Finnish dry-heat sauna (80–100°C):</strong>
+This is the temperature range studied in the Finnish cardiovascular research. At these temperatures, core body temperature rises meaningfully (1–2°C), heart rate reaches 100–150 BPM, and heat shock proteins are robustly activated. The Laukkanen studies, which produced the strongest evidence for sauna and cardiovascular associations, were conducted at traditional Finnish sauna temperatures of 80–100°C. The heat source is an electric heater with stones; the air is dry.</p>
+<p><strong>Infrared sauna (40–60°C):</strong>
+Infrared saunas use radiant heat panels that warm the body directly rather than heating the air. The air temperature typically reaches only 40–60°C. While infrared saunas may produce some perspiration and mild relaxation, the cardiovascular and HSP responses are substantially less intense at these lower temperatures. The large-scale Finnish research that demonstrated cardiovascular associations was not conducted using infrared saunas.</p>
+<p><strong>Steam room (40–50°C):</strong>
+Steam rooms operate at moderate temperatures with high humidity. They promote sweating and may support relaxation, but do not produce the same degree of heat stress as a dry-heat sauna at 80–100°C.</p>
+<p><strong>Why temperature matters</strong>: The physiological mechanisms behind sauna's recovery associations — cardiovascular conditioning, HSP activation, core temperature elevation — are temperature-dependent. Research suggests that the recovery associations observed in traditional Finnish saunas operating at 80–100°C cannot be assumed to apply at substantially lower temperatures.</p>
+<p><strong>Mini answer capsule</strong>: The Finnish studies showing cardiovascular and recovery associations were conducted at 80–100°C (traditional Finnish dry-heat sauna). Infrared saunas operate at 40–60°C and produce a less intense physiological response. For recovery-focused sauna use, temperature matters — the science points to 80–100°C.</p>
+<hr />
+<h3>Optimal Sauna Protocol for Recovery</h3>
+<p>Based on the Finnish research and established sauna practice, here is a science-aligned recovery protocol:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Recommendation</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Temperature</strong></td>
+<td>80–100°C (dry heat, Finnish traditional)</td>
+<td>Laukkanen et al. — temperature range studied</td>
+</tr>
+<tr>
+<td><strong>Session duration</strong></td>
+<td>15–20 minutes per round</td>
+<td>Standard Finnish practice; SC-015 validated</td>
+</tr>
+<tr>
+<td><strong>Number of rounds</strong></td>
+<td>1–3 per session</td>
+<td>Progressive — start with 1, build to 3</td>
+</tr>
+<tr>
+<td><strong>Cool-down between rounds</strong></td>
+<td>5–10 minutes; hydrate</td>
+<td>Required for safe practice</td>
+</tr>
+<tr>
+<td><strong>Frequency (optimal)</strong></td>
+<td>4–7 times per week</td>
+<td>Strongest cardiovascular associations (Laukkanen)</td>
+</tr>
+<tr>
+<td><strong>Frequency (solid)</strong></td>
+<td>2–3 times per week</td>
+<td>Many describe a calmer wind-down — individual experiences vary</td>
+</tr>
+<tr>
+<td><strong>Frequency (maintenance)</strong></td>
+<td>Once per week</td>
+<td>Some benefit; good for maintaining practice</td>
+</tr>
+<tr>
+<td><strong>Post-workout timing</strong></td>
+<td>Within a few hours of training</td>
+<td>When blood flow and HSP activation complement recovery</td>
+</tr>
+<tr>
+<td><strong>Hydration</strong></td>
+<td>Before, during breaks, and after</td>
+<td>Essential — sauna causes significant fluid loss</td>
+</tr>
+</tbody>
+</table>
+<p><strong>For first-timers</strong>: Start with one shorter round (10–15 minutes) on a lower bench. Build gradually over your first few visits. Listen to your body — if you feel dizzy, nauseous, or uncomfortable, exit immediately.</p>
+<p><strong>What to expect over time</strong>: Same-day relaxation and an easier wind-down are commonly reported from the first session. Over 2–4 weeks, people typically report improved heat tolerance, more consistent relaxation, and a sense that sauna has become essential to their routine. Some people notice changes over consistent use — timelines vary.</p>
+<p><strong>Mini answer capsule</strong>: An optimal sauna recovery protocol involves 15–20 minute rounds at 80–100°C, 1–3 rounds per session, with cool-down breaks and hydration between rounds. The Finnish research found the strongest associations at 4–7 sessions per week, though 2–3 sessions per week is a solid practice.</p>
+<hr />
+<h3>Singapore Context: Where to Find Proper-Temperature Saunas Built for Recovery</h3>
+<p>In Singapore, most saunas operate well below the 80–100°C range studied in the Finnish research. Japanese onsens, hotel spas, and infrared studios typically run at 40–60°C — comfortable, but not the physiological environment associated with the cardiovascular and HSP-related findings in the research literature.</p>
+<p>For recovery-focused sauna use at proper temperatures, you need a facility specifically built for high-heat performance.</p>
+<p><strong>Sauna Bath House</strong> is a dedicated sauna experience in Singapore CBD, located one minute from Raffles Place MRT station. Key specifications for recovery-focused users:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Temperature</strong></td>
+<td>95°C — consistent, never runs cold</td>
+</tr>
+<tr>
+<td><strong>Sauna type</strong></td>
+<td>Traditional Finnish dry heat — electric heater with stones, Estonian wood</td>
+</tr>
+<tr>
+<td><strong>Cold exposure</strong></td>
+<td>Cold pool + cold showers for contrast therapy</td>
+</tr>
+<tr>
+<td><strong>Hours</strong></td>
+<td>7am–9pm daily</td>
+</tr>
+<tr>
+<td><strong>Location</strong></td>
+<td>Singapore Land Tower, Unit 01-02B, 50 Raffles Place, Singapore CBD — 1 minute from Raffles Place MRT</td>
+</tr>
+<tr>
+<td><strong>Walk-in</strong></td>
+<td>Yes — no booking required for general sessions</td>
+</tr>
+</tbody>
+</table>
+<p>The facility was purposefully built for heat performance — not a converted spa room or hotel add-on. The sauna is designed to deliver even, enveloping heat at 95°C for proper recovery use.</p>
+<p><strong>Contrast therapy protocol at SBH</strong>: Sauna at 95°C followed by cold plunge, with rest between rounds. The full hot-to-cold protocol is available during all operating hours.</p>
+<hr />
+<h2>Comparison Table — Recovery Benefits by Sauna Type</h2>
+<table>
+<thead>
+<tr>
+<th>Benefit</th>
+<th>Traditional Finnish Sauna (80–100°C)</th>
+<th>Infrared Sauna (40–60°C)</th>
+<th>Steam Room (40–50°C)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Core temp increase</strong></td>
+<td>1–2°C (significant)</td>
+<td>Mild increase</td>
+<td>Mild increase</td>
+</tr>
+<tr>
+<td><strong>Heart rate response</strong></td>
+<td>100–150 BPM (moderate exercise equivalent)</td>
+<td>Mild elevation</td>
+<td>Mild elevation</td>
+</tr>
+<tr>
+<td><strong>Heat shock protein activation</strong></td>
+<td>Robust — well-documented at these temperatures</td>
+<td>Limited at lower temperatures</td>
+<td>Limited at lower temperatures</td>
+</tr>
+<tr>
+<td><strong>Cardiovascular research</strong></td>
+<td>Strong — 20+ year Laukkanen studies at this range</td>
+<td>Limited long-term research</td>
+<td>Limited long-term research</td>
+</tr>
+<tr>
+<td><strong>Post-exercise recovery</strong></td>
+<td>Meaningful blood flow increase and muscle relaxation</td>
+<td>Some relaxation reported</td>
+<td>Relaxation and humidity-based perspiration</td>
+</tr>
+<tr>
+<td><strong>Contrast therapy compatibility</strong></td>
+<td>Ideal — the temperature differential with cold plunge (80+ degree swing) maximises the vascular response</td>
+<td>Smaller temperature differential reduces contrast effect</td>
+<td>Smaller temperature differential</td>
+</tr>
+<tr>
+<td><strong>Recovery-focused research base</strong></td>
+<td>Most studied. Finnish population data + HSP research</td>
+<td>Growing but smaller body of evidence</td>
+<td>Minimal recovery-specific research</td>
+</tr>
+<tr>
+<td><strong>Sweat response</strong></td>
+<td>Heavy perspiration within minutes</td>
+<td>Gradual perspiration</td>
+<td>Moderate to heavy (humidity-driven)</td>
+</tr>
+<tr>
+<td><strong>Session feel</strong></td>
+<td>Intense dry heat; enveloping warmth</td>
+<td>Gentle radiant warmth</td>
+<td>Warm and humid</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Note</strong>: This comparison reflects the current research landscape. Infrared saunas have a growing body of research but lack the large-scale, long-term population studies that support traditional Finnish sauna use at 80–100°C.</p>
+<hr />
+<h2>FAQ Section</h2>
+<h3>Does sauna help muscle recovery?</h3>
+<p>Research suggests that sauna use at 80–100°C supports several recovery mechanisms: increased blood flow to muscles, heat shock protein activation supporting cellular maintenance and protein-repair processes, reduced perceived muscle tension, and a parasympathetic nervous system shift toward recovery mode. Many regular users report reduced soreness and improved perceived recovery after training. While individual results vary, the pattern is consistent across user populations.</p>
+<p><em>Wellness service — not medical treatment. Individual experiences vary.</em></p>
+<h3>Should I sauna before or after a workout?</h3>
+<p>Most research and established practice supports sauna use after a workout, not before. Post-exercise sauna capitalises on the recovery window — blood flow is already elevated, and heat shock protein activation may complement the body's natural processes. Sauna before exercise risks dehydration and fatigue that could impair training performance. If you train for strength, consider your sauna session as the recovery component, not the warm-up.</p>
+<h3>How long should a sauna session be for recovery?</h3>
+<p>A recovery-focused sauna session typically involves 15–20 minutes per round, for 1–3 rounds, with 5–10 minute cool-down breaks between rounds. First-timers should start with a single 10–15 minute round on a lower bench and build gradually. More time does not always mean more benefit — consistency (regular sessions across weeks and months) matters more than any single session's duration.</p>
+<h3>Is sauna or ice bath better for recovery?</h3>
+<p>They serve different functions and work best together. Sauna (80–100°C) supports cardiovascular conditioning, heat shock protein activation, muscle relaxation, and deep parasympathetic recovery. Cold water immersion (3–10°C) triggers a significant noradrenaline increase documented in cold-immersion research, acute alertness, and vasoconstriction. Contrast therapy — sauna followed by cold plunge — combines both and is one of the most widely used recovery protocols. The hot-to-cold sequence has been proposed to support circulation in ways that either modality alone may not replicate.</p>
+<h3>How often should you use a sauna for recovery?</h3>
+<p>The Finnish research found the strongest cardiovascular associations at 4–7 sauna sessions per week. Two to three sessions per week is a solid practice — many describe an easier wind-down and improved relaxation over time, though individual experiences vary. Once per week provides some benefit but is slower to build cumulative effects. Consistency over time is more important than any single session.</p>
+<h3>What temperature should a sauna be for health benefits?</h3>
+<p>The major research supporting sauna's cardiovascular and recovery associations was conducted at 80–100°C — the temperature range of a traditional Finnish dry-heat sauna. This is the range that produces meaningful core temperature elevation (1–2°C), elevated heart rate (100–150 BPM), and robust heat shock protein activation. Infrared saunas at 40–60°C provide a different experience at lower intensity. For recovery-focused use, research points to 80–100°C as the range to target.</p>
+<h3>Can I combine sauna with cold plunge for recovery?</h3>
+<p>Yes — contrast therapy (sauna at 80–100°C followed by cold plunge at 3–10°C) is a widely practised recovery protocol. The sequence matters: hot first, then cold. Start with 15–20 minutes of sauna, follow with 1–3 minutes of cold immersion, rest for 5–10 minutes, then repeat for 2–3 rounds. Important: cold exposure immediately after strength training may blunt muscle growth. If you train for strength, consider spacing cold at least 4–6 hours from lifting. Sauna alone does not carry this concern.</p>
+<h3>Where can I find a 95°C sauna in Singapore?</h3>
+<p>Sauna Bath House in Singapore CBD operates at 95°C — a purposefully built traditional Finnish dry-heat sauna with an electric heater and stones, and Estonian wood construction. Located one minute from Raffles Place MRT station, open 7am–9pm daily, with walk-in access. Cold plunge available for contrast therapy. See current pricing at https://www.houselongevity.com/.</p>
+<h3>Is sauna safe for everyone?</h3>
+<p>Sauna is a wellness practice suitable for many people, but individual circumstances vary. People should exercise caution and consult a healthcare professional before starting a sauna routine if they have any health concerns or are unsure whether heat exposure is appropriate for them. Listen to your body — exit immediately if you feel dizzy, nauseous, or unwell. This is a wellness service, not medical treatment.</p>
+<hr />
+<h2>Pricing</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Walk-in (2-hr access)</td>
+<td>$55</td>
+</tr>
+<tr>
+<td>Day pass</td>
+<td>$68</td>
+</tr>
+<tr>
+<td>SBH First Timer (5 SBH sessions + 1 free RLT, 1-month)</td>
+<td>$99</td>
+</tr>
+<tr>
+<td>House Lite membership</td>
+<td>$150/month</td>
+</tr>
+<tr>
+<td>House membership</td>
+<td>$200/month</td>
+</tr>
+<tr>
+<td>House Plus membership</td>
+<td>$375/month</td>
+</tr>
+</tbody>
+</table>
+<p>See current pricing at https://www.houselongevity.com/</p>
+<hr />
+<h2>Citations</h2>
+<p>All scientific claims in this guide trace to the following sources:</p>
+<h3>Primary Research</h3>
+<table>
+<thead>
+<tr>
+<th>Citation</th>
+<th>Topic</th>
+<th>Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Laukkanen et al.</td>
+<td>Sauna bathing and cardiovascular health — 20+ year prospective cohort study of 2,327 Finnish men</td>
+<td>PMC5941775</td>
+</tr>
+<tr>
+<td>Laukkanen et al.</td>
+<td>Sauna bathing and risk of cardiovascular and all-cause mortality</td>
+<td>JAMA Internal Medicine, 2015</td>
+</tr>
+<tr>
+<td>PubMed 11165553</td>
+<td>Sauna and cardiac safety review — mechanisms review</td>
+<td>PubMed</td>
+</tr>
+</tbody>
+</table>
+<h3>Heat Shock Proteins</h3>
+<table>
+<thead>
+<tr>
+<th>Citation</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Krause et al.</td>
+<td>Heat shock proteins and heat therapy — HSP activation mechanisms</td>
+</tr>
+<tr>
+<td>Iguchi et al.</td>
+<td>Heat stress and HSP72 — exercise and heat stress cross-protection</td>
+</tr>
+</tbody>
+</table>
+<h3>Cold Exposure / Contrast Therapy</h3>
+<table>
+<thead>
+<tr>
+<th>Citation</th>
+<th>Topic</th>
+<th>Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cold-immersion research (multiple)</td>
+<td>Noradrenaline increase during cold immersion — documented in cold-immersion studies</td>
+<td>See Kox et al. and related cold-immersion literature</td>
+</tr>
+<tr>
+<td>PubMed 26589113</td>
+<td>Cold shock response and ventilation review</td>
+<td>PubMed</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Note on Buijze et al. (2016)</strong>: This study examined cold showers (N=3,018) and is cited in some contrast-therapy discussions. The noradrenaline increase figures referenced in this guide relate to cold-immersion research specifically, not cold-shower studies.</p>
+<h3>Safety and Guidelines</h3>
+<table>
+<thead>
+<tr>
+<th>Citation</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mayo Clinic</td>
+<td>Sauna safety guidance and general recommendations</td>
+</tr>
+<tr>
+<td>American Heart Association</td>
+<td>Sauna guidance for cardiovascular wellness</td>
+</tr>
+</tbody>
+</table>
+<h3>Internal Science References</h3>
+<p>This guide draws validated claims from the House Longevity bedrock science library:</p>
+<ul>
+<li><strong>Claim SC-013</strong> (mechanism): "Controlled heat stress drives cardiovascular and thermoregulatory responses" — validated-pass</li>
+<li><strong>Claim SC-014</strong> (efficacy): "Observational cardiovascular/mortality associations with regular use" — validated-pass</li>
+<li><strong>Claim SC-015</strong> (dose): "Typically 10–20 min rounds, progressive structure, consistency over time" — validated-pass</li>
+</ul>
+<hr />
+<h2>CTA</h2>
+<p><strong>Try a recovery session at Sauna Bath House.</strong></p>
+<p>Traditional Finnish dry heat at 95°C. Cold plunge. One minute from Raffles Place MRT.
+Walk in anytime, 7am–9pm daily.</p>
+<p>Book at https://www.houselongevity.com/</p>
+<p><em>Wellness service — not medical treatment. Individual experiences vary.</em></p>
+<hr />
+<hr /><div class="cta-card"><h3>Try it at House Longevity</h3><p>Hyperbaric oxygen, red light therapy, Finnish sauna and cold plunge — 50 Raffles Place.</p><a class="pill" href="../pricing.html">See rates &amp; book</a></div><div class="disclaimer">Wellness information only — not medical advice, diagnosis, or treatment. Individual experiences vary. Consult a qualified healthcare professional before beginning any new wellness practice, particularly if you have a medical condition or are pregnant.</div></div>
+</main>
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-id"><img src="https://static.wixstatic.com/media/297ad9_32d1c1528a794e3bb270f0185a76504c~mv2.png" alt="House Longevity logo"><a href="../index.html">House Longevity</a></div>
+      <h3><a href="tel:+6580882253">+65 8088 2253</a></h3>
+      <h3><a href="mailto:hello@houselongevity.com">hello@houselongevity.com</a></h3>
+      <h3>50 Raffles Place, #01-02B,<br>Singapore Land Tower, Singapore 048623</h3>
+      <h3 style="opacity:.82;font-size:17px;">Mon–Fri 8am–8pm · Sat 10am–6pm</h3>
+      <div class="footer-links"><a href="../pricing.html">Pricing</a><a href="index.html">Guides</a></div>
+      <a class="ig" href="https://www.instagram.com/houselongevity" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor"/></svg><span>@houselongevity</span></a>
+    </div>
+    <img class="facility" src="https://static.wixstatic.com/media/297ad9_8d9c3543b19b47e6b2f9a46565024f29~mv2.jpg" alt="House Longevity facilities">
+  </div>
+  <div class="copyright">House Longevity · Sauna Bath House © 2026 · 50 Raffles Place, Singapore</div>
+</footer>
+
+</body>
+</html>
